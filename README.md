@@ -1,40 +1,38 @@
 # Engineering Air Quality Analysis
 
-## Project Overview
-This data visualization project investigates air quality measurements across three distinct environments at NUS Engineering. The study compares pollutant levels and temperature readings from **indoor, hybrid, and outdoor** settings to understand spatial variations in air quality. Built using **R** and the **Tidyverse** package.
+Compared indoor, hybrid and outdoor air quality at NUS Engineering across 5 pollutant and temperature measures using R.
 
-### Course: ESE3201 Air Quality in Changing Environments
+**Tech:** R · Tidyverse · R Markdown
 
----
+## Overview
 
-## Measured Parameters
+A data visualization project comparing air quality across three environments at NUS Engineering (indoor, hybrid and outdoor) to understand spatial variation in pollutant levels and temperature. Each location was measured over 60 timesteps with air quality sensors.
 
-- **Temperature (°C)** - Ambient temperature
-- **CO (ppm)** - Carbon monoxide concentration
-- **NO₂ (ppm)** - Nitrogen dioxide concentration  
-- **O₃ (ppm)** - Ozone concentration
-- **SO₂ (ppm)** - Sulfur dioxide concentration
+**Measured parameters:** temperature (°C), carbon monoxide (CO, ppm), nitrogen dioxide (NO₂, ppm), ozone (O₃, ppm) and sulfur dioxide (SO₂, ppm).
 
-**Data Collection:** 60 timestep measurements per location using air quality sensors
+## Key Features
 
----
+1. **Time series analysis:** pollutant concentrations over 60 timesteps across all three locations (`time_series_grid.png`).
+2. **Normalized pollutant levels:** average levels compared on a 0–1 min-max scale (`barchart_normalised.png`).
+3. **Distribution analysis:** box plots of each measurement's distribution (`boxplot_distribution.png`).
+4. **Correlation heatmap:** relationships between air quality variables (`heatmap_correlation.png`).
 
-## Visualizations
+## Repository Structure
 
-1. **Time Series Analysis**  
-   Tracks pollutant concentrations over 60 timesteps across all three locations
-   * File: `time_series_grid.png`
+```
+├─ Analysis.Rmd              # Analysis and visualization code
+├─ data/                     # Sensor readings for each location (.xlsx)
+├─ time_series_grid.png
+├─ barchart_normalised.png
+├─ boxplot_distribution.png
+└─ heatmap_correlation.png
+```
 
-2. **Normalized Pollutant Levels**  
-   Compares average pollutant levels using min-max normalization (0-1 scale)
-   * File: `barchart_normalised.png`
+## Getting Started
 
-3. **Distribution Analysis**  
-   Box plots showing the statistical distribution of measurements
-   * File: `boxplot_distribution.png`
+1. Install R and the Tidyverse package.
+2. Open `Analysis.Rmd` in RStudio and knit it to reproduce the charts.
 
-4. **Correlation Heatmap**  
-   Explores relationships between different air quality variables
-   * File: `heatmap_correlation.png`
+## Context
 
----
+Course: ESE3201 Air Quality in Changing Environments, National University of Singapore.
